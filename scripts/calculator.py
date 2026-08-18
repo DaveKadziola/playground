@@ -1,7 +1,5 @@
-# Simple Calculator class exercise: add(), subtract(), multiply() and divide()
-
-
 class Calculator:
+    # Write methods to add(), subtract(), multiply() and divide()
     def add(self, a, b):
         return a + b
 
